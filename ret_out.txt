@@ -1,0 +1,32 @@
+[p01] D1=0.3869 D2(stab46-0.8)=0.6131 kept46-0.8=19 (6s)
+[p02] D1=1.0000 D2(stab46-0.8)=0.6131 kept46-0.8=19 (12s)
+[p03] D1=0.7654 D2(stab46-0.8)=0.7654 kept46-0.8=17 (19s)
+[p04] D1=0.6548 D2(stab46-0.8)=0.6164 kept46-0.8=19 (25s)
+[p05] D1=0.5531 D2(stab46-0.8)=0.5531 kept46-0.8=16 (31s)
+[p06] D1=0.5307 D2(stab46-0.8)=0.5307 kept46-0.8=14 (37s)
+[p07] D1=0.7479 D2(stab46-0.8)=0.7472 kept46-0.8=17 (43s)
+[p08] D1=0.9337 D2(stab46-0.8)=0.8669 kept46-0.8=14 (49s)
+[p09] D1=0.7670 D2(stab46-0.8)=0.6785 kept46-0.8=17 (55s)
+
+=== new-feature stability pi (lambda=0.01, mean over 9 folds) ===
+  sess_cap       pi_mean=0.78 per-fold=[0.82, 0.84, 0.86, 0.86, 0.9, 0.76, 0.76, 0.62, 0.64]
+  fav_sess_cap   pi_mean=0.36 per-fold=[0.58, 0.4, 0.36, 0.48, 0.22, 0.22, 0.44, 0.32, 0.24]
+  active7        pi_mean=0.34 per-fold=[0.3, 0.54, 0.28, 0.38, 0.34, 0.36, 0.16, 0.54, 0.16]
+kept46 pi>=0.8 per fold: {'p01': 19, 'p02': 19, 'p03': 17, 'p04': 19, 'p05': 16, 'p06': 14, 'p07': 17, 'p08': 14, 'p09': 17}
+D1 46feat          STRICT LOSO-9 mean9=0.7044 mean12=0.7783 proxy=88 bars=(9, 8, 6)
+    per-case: {'p01': 0.3869, 'p02': 1.0, 'p03': 0.7654, 'p04': 0.6548, 'p05': 0.5531, 'p06': 0.5307, 'p07': 0.7479, 'p08': 0.9337, 'p09': 0.767}
+    regressions vs v23: {}
+D2 46feat+stab0.8  STRICT LOSO-9 mean9=0.6649 mean12=0.7487 proxy=96 bars=(9, 9, 7)
+    per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6164, 'p05': 0.5531, 'p06': 0.5307, 'p07': 0.7472, 'p08': 0.8669, 'p09': 0.6785}
+    regressions vs v23: {}
+
+=== QUIET ERROR ANALYSIS p01/p02 (43 feats, full vs stab-0.8) ===
+  p01 full-43 top5: [('g60941', '  '), ('g45301', 'BO'), ('g36014', '  '), ('g5379', '  '), ('g5100', '  ')]  score=0.3869
+  p01 stab-0.8 top5: [('g45301', 'BO'), ('g60941', '  '), ('g59361', '  '), ('g36014', '  '), ('g5379', '  ')]  score=0.6131
+  p01 breakout g91975 vs full-#1 g60941: z-diff contributions (bo-top) top6: [('hz_s_nz', -4.53), ('d3', 0.85), ('favshare', 0.61), ('accel', -0.56), ('hz_s_res', -0.26), ('hz_se', -0.26)]
+     pi of those feats: {'hz_s_nz': 1.0, 'd3': 0.98, 'favshare': 1.0, 'accel': 0.02, 'hz_s_res': 0.94, 'hz_se': 0.94}
+  p02 full-43 top5: [('g59995', 'BO'), ('g16504', '  '), ('g245', 'BO'), ('g80392', '  '), ('g39601', '  ')]  score=0.6131
+  p02 stab-0.8 top5: [('g59995', 'BO'), ('g16504', '  '), ('g245', 'BO'), ('g80392', '  '), ('g39601', '  ')]  score=0.6131
+  p02 breakout g59995 vs full-#1 g59995: z-diff contributions (bo-top) top6: [('pf1', 0.0), ('pf3', 0.0), ('pf7', 0.0), ('pfa3', 0.0), ('pfa7', 0.0), ('pflife', 0.0)]
+     pi of those feats: {'pf1': 1.0, 'pf3': 0.16, 'pf7': 0.04, 'pfa3': 1.0, 'pfa7': 1.0, 'pflife': 0.96}
+total wall: 68s

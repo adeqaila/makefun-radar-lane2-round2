@@ -1,0 +1,32 @@
+=== TRUE p05 PROFILES (id->game) ===
+  top-5 picks:
+    rank 1 g70374 BO=True visits=8835 fav=1012 sess=13.8 days=22 last7=[547, 596, 607, 706, 1118, 1326, 1279]
+    rank 2 g53640 BO=True visits=6699 fav=406 sess=16 days=35 last7=[338, 548, 555, 523, 769, 732, 981]
+    rank 3 g40008 BO=False visits=7290 fav=492 sess=23.7 days=3 last7=[0, 0, 0, 0, 2594, 1973, 2723]
+    rank 4 g72429 BO=False visits=12757 fav=1383 sess=22.1 days=118 last7=[88, 95, 100, 106, 2979, 1645, 1540]
+    rank 5 g86127 BO=False visits=2531 fav=194 sess=10.5 days=3 last7=[0, 0, 0, 0, 484, 1086, 961]
+  breakouts:
+    g75490 rank=21 visits=828 fav=47 sess=27.7 days=1 last7=[0, 0, 0, 0, 0, 0, 828] outcome30=?
+    g32722 rank=36 visits=1994 fav=60 sess=4.7 days=4 last7=[0, 0, 0, 352, 542, 631, 469] outcome30=?
+    g53640 rank=2 visits=6699 fav=406 sess=16 days=35 last7=[338, 548, 555, 523, 769, 732, 981] outcome30=?
+    g70374 rank=1 visits=8835 fav=1012 sess=13.8 days=22 last7=[547, 596, 607, 706, 1118, 1326, 1279] outcome30=?
+    g75490 (rank 21) top |w*x| contributions (full model): [('last1_prev', 3.21), ('last1_ratio', 1.4), ('d3', 1.24), ('hz_s_res', -1.2), ('hz_se', -1.2), ('peak_ratio', 1.17)]
+    g32722 (rank 36) top |w*x| contributions (full model): [('s_x_new', 1.43), ('peak_ratio', 1.17), ('hz_s_res', -0.88), ('hz_se', -0.88), ('hz_s', 0.84), ('new_track', 0.73)]
+    g53640 (rank 2) top |w*x| contributions (full model): [('proj_g', 1.24), ('hz_s_nz', 1.2), ('cr_max_l3', 0.86), ('m3', -0.68), ('peak_ratio', -0.67), ('log_last1', 0.53)]
+    g70374 (rank 1) top |w*x| contributions (full model): [('proj_g', 1.26), ('favshare', 1.25), ('m3', -1.21), ('hz_s_nz', 1.1), ('cr_max_l3', 1.04), ('log_last1', 0.6)]
+
+=== BLEND-WEIGHT SWEEP (outer LOSO; w = (0.5*(1-wl)/0.5 scaled)) ===
+  w = (hz, logi, v23) with hz:v23 kept at 4:1, logistic weight wl
+  full-43 wl=0.5 w=(0.40,0.5,0.10): p05=0.5531 proxy=88 bars=(9, 8, 6) min_other=0.3869 mean9=0.6482
+  full-43 wl=0.6 w=(0.32,0.6,0.08): p05=0.5531 proxy=88 bars=(9, 8, 6) min_other=0.3869 mean9=0.6468
+  full-43 wl=0.7 w=(0.24,0.7,0.06): p05=0.5531 proxy=88 bars=(9, 8, 6) min_other=0.3869 mean9=0.6471
+  full-43 wl=0.8 w=(0.16,0.8,0.04): p05=0.5531 proxy=88 bars=(9, 8, 6) min_other=0.3869 mean9=0.6507
+  full-43 wl=0.9 w=(0.08,0.9,0.02): p05=0.5531 proxy=84 bars=(8, 8, 6) min_other=0.0000 mean9=0.6026
+  full-43 wl=1.0 w=(0.00,1.0,0.00): p05=0.5531 proxy=74 bars=(8, 7, 4) min_other=0.0000 mean9=0.5415
+  stab-0.8 wl=0.5 w=(0.40,0.5,0.10): p05=0.5531 proxy=98 bars=(9, 9, 8) min_other=0.6131 mean9=0.6761
+  stab-0.8 wl=0.6 w=(0.32,0.6,0.08): p05=0.5531 proxy=98 bars=(9, 9, 8) min_other=0.6131 mean9=0.6746
+  stab-0.8 wl=0.7 w=(0.24,0.7,0.06): p05=0.5531 proxy=84 bars=(9, 8, 5) min_other=0.3869 mean9=0.6246
+  stab-0.8 wl=0.8 w=(0.16,0.8,0.04): p05=0.5531 proxy=78 bars=(9, 8, 3) min_other=0.3869 mean9=0.5983
+  stab-0.8 wl=0.9 w=(0.08,0.9,0.02): p05=0.5531 proxy=78 bars=(9, 8, 3) min_other=0.3869 mean9=0.5766
+  stab-0.8 wl=1.0 w=(0.00,1.0,0.00): p05=0.3601 proxy=60 bars=(8, 4, 2) min_other=0.0000 mean9=0.4364
+total wall: 46s

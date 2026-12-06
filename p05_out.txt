@@ -1,0 +1,48 @@
+=== 1. p05 ERROR ANALYSIS ===
+  p05 breakouts: ['g75490', 'g32722', 'g53640', 'g70374']
+  H85-full top10: [('g70374', 'BO'), ('g53640', 'BO'), ('g86127', '  '), ('g40008', '  '), ('g72429', '  '), ('g67902', '  '), ('g58141', '  '), ('g82626', '  '), ('g66330', '  '), ('g36035', '  ')]
+  H85-full breakout ranks: {'g75490': 16, 'g32722': 31, 'g53640': 2, 'g70374': 1} score=0.5531
+    logistic pct of breakouts: {'g75490': 0.965, 'g32722': 0.779, 'g53640': 0.994, 'g70374': 1.0}
+    HZ pct of breakouts: {'g75490': 0.767, 'g32722': 0.901, 'g53640': 0.994, 'g70374': 1.0}
+    v23 pct of breakouts: {'g75490': 0.5, 'g32722': 0.349, 'g53640': 0.977, 'g70374': 0.994}
+  stab-0.8 top10: [('g70374', 'BO'), ('g53640', 'BO'), ('g40008', '  '), ('g72429', '  '), ('g86127', '  '), ('g67902', '  '), ('g58141', '  '), ('g82626', '  '), ('g66330', '  '), ('g49703', '  ')]
+  stab-0.8 breakout ranks: {'g75490': 21, 'g32722': 36, 'g53640': 2, 'g70374': 1} score=0.5531
+    logistic pct of breakouts: {'g75490': 0.948, 'g32722': 0.733, 'g53640': 0.983, 'g70374': 0.994}
+    HZ pct of breakouts: {'g75490': 0.767, 'g32722': 0.901, 'g53640': 0.994, 'g70374': 1.0}
+    v23 pct of breakouts: {'g75490': 0.5, 'g32722': 0.349, 'g53640': 0.977, 'g70374': 0.994}
+  missed breakouts (rank>5): ['g75490', 'g32722'] ; picked: ['g53640', 'g70374']
+    g75490 (rank 16) top |standardised| feats: [('last1_prev', 4.59), ('n_nz', -2.76), ('first_nz', 2.76), ('streak', -2.76), ('hz_s_res', 2.72)] ; raw visits=164 fav=4 sess=9.9 days=2
+    g32722 (rank 31) top |standardised| feats: [('s_x_new', 3.06), ('hz_s', 2.91), ('young', 2.68), ('accel', 2.61), ('s_x_days', 2.42)] ; raw visits=181951 fav=7032 sess=19.0 days=865
+    g53640 (rank 2) visits=64669 fav=1505 sess=17.8
+    g70374 (rank 1) visits=30034 fav=1728 sess=21.4
+
+=== 2. PI x LAM GRID (outer LOSO, diagnostic — selection priced by E6) ===
+  stability tables done (35s)
+  lam=0.005 pi>=0.60: p05=0.5531 proxy=90 bars=(9, 8, 7) min_other=0.3869 mean9=0.6499 (41s)
+  lam=0.005 pi>=0.65: p05=0.5531 proxy=90 bars=(9, 8, 7) min_other=0.3869 mean9=0.6487 (47s)
+  lam=0.005 pi>=0.70: p05=0.5531 proxy=90 bars=(9, 8, 7) min_other=0.3869 mean9=0.6422 (53s)
+  lam=0.005 pi>=0.75: p05=0.5531 proxy=90 bars=(9, 8, 7) min_other=0.3869 mean9=0.6422 (59s)
+  lam=0.005 pi>=0.80: p05=0.5531 proxy=88 bars=(9, 8, 6) min_other=0.3869 mean9=0.6389 (64s)
+  lam=0.005 pi>=0.85: p05=0.5531 proxy=88 bars=(9, 8, 6) min_other=0.3869 mean9=0.6348 (69s)
+  lam=0.005 pi>=0.90: p05=0.5531 proxy=96 bars=(9, 9, 7) min_other=0.5307 mean9=0.6600 (74s)
+  lam=0.010 pi>=0.60: p05=0.5531 proxy=90 bars=(9, 8, 7) min_other=0.3869 mean9=0.6510 (80s)
+  lam=0.010 pi>=0.65: p05=0.5531 proxy=90 bars=(9, 8, 7) min_other=0.3869 mean9=0.6510 (85s)
+  lam=0.010 pi>=0.70: p05=0.5531 proxy=86 bars=(9, 8, 6) min_other=0.3869 mean9=0.6114 (90s)
+  lam=0.010 pi>=0.75: p05=0.5531 proxy=90 bars=(9, 8, 7) min_other=0.3869 mean9=0.6510 (94s)
+  lam=0.010 pi>=0.80: p05=0.5531 proxy=98 bars=(9, 9, 8) min_other=0.6131 mean9=0.6761 (99s)
+  lam=0.010 pi>=0.85: p05=0.5531 proxy=94 bars=(9, 9, 6) min_other=0.5087 mean9=0.6512 (103s)
+  lam=0.010 pi>=0.90: p05=0.5531 proxy=94 bars=(9, 9, 6) min_other=0.5087 mean9=0.6595 (107s)
+  lam=0.020 pi>=0.60: p05=0.5531 proxy=96 bars=(9, 9, 7) min_other=0.5087 mean9=0.6468 (111s)
+  lam=0.020 pi>=0.65: p05=0.5531 proxy=96 bars=(9, 9, 7) min_other=0.5087 mean9=0.6471 (115s)
+  lam=0.020 pi>=0.70: p05=0.5531 proxy=94 bars=(9, 9, 6) min_other=0.5087 mean9=0.6340 (118s)
+  lam=0.020 pi>=0.75: p05=0.5531 proxy=96 bars=(9, 9, 7) min_other=0.5087 mean9=0.6558 (122s)
+  lam=0.020 pi>=0.80: p05=0.5531 proxy=96 bars=(9, 9, 7) min_other=0.5087 mean9=0.6500 (125s)
+  lam=0.020 pi>=0.85: p05=0.5531 proxy=84 bars=(9, 8, 5) min_other=0.3869 mean9=0.6032 (128s)
+  lam=0.020 pi>=0.90: p05=0.5531 proxy=78 bars=(9, 8, 3) min_other=0.3869 mean9=0.5660 (131s)
+
+=== 3. L-BFGS-B refit (same objective as team GD recipe) ===
+LBFGS-B STRICT LOSO-9 mean9=0.6933 mean12=0.7700 proxy=88 bars=(9, 8, 6)
+    per-case: {'p01': 0.3869, 'p02': 1.0, 'p03': 0.7654, 'p04': 0.6399, 'p05': 0.5531, 'p06': 0.5307, 'p07': 0.753, 'p08': 0.9337, 'p09': 0.6773}
+    regressions vs v23: {}
+    corr(LBFGS z, GD-6000 z) per fold: {'p01': 0.983, 'p02': 0.9806, 'p03': 0.985, 'p04': 0.9861, 'p05': 0.9805, 'p06': 0.9884, 'p07': 0.9812, 'p08': 0.989, 'p09': 0.9835}
+total wall: 137s

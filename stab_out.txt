@@ -1,0 +1,88 @@
+timing: one L1 fit (300 iters, 800 rows) = 0.023s
+[p01] outer done (23s) inner-pick=H85-full inner-mean={'H85-full': 0.7288, 'stab-0.6': 0.6834, 'stab-0.8': 0.6461, 'mask-0.6': 0.6685, 'soft-pi': 0.6724} kept={'pi>=0.6': 25, 'pi>=0.8': 16}
+[p02] outer done (46s) inner-pick=stab-0.8 inner-mean={'H85-full': 0.6509, 'stab-0.6': 0.6545, 'stab-0.8': 0.6835, 'mask-0.6': 0.629, 'soft-pi': 0.6531} kept={'pi>=0.6': 25, 'pi>=0.8': 17}
+[p03] outer done (69s) inner-pick=H85-full inner-mean={'H85-full': 0.6991, 'stab-0.6': 0.6343, 'stab-0.8': 0.6679, 'mask-0.6': 0.6542, 'soft-pi': 0.6548} kept={'pi>=0.6': 29, 'pi>=0.8': 17}
+[p04] outer done (91s) inner-pick=H85-full inner-mean={'H85-full': 0.7065, 'stab-0.6': 0.6531, 'stab-0.8': 0.6351, 'mask-0.6': 0.64, 'soft-pi': 0.6501} kept={'pi>=0.6': 24, 'pi>=0.8': 16}
+[p05] outer done (113s) inner-pick=soft-pi inner-mean={'H85-full': 0.6858, 'stab-0.6': 0.6634, 'stab-0.8': 0.6827, 'mask-0.6': 0.6372, 'soft-pi': 0.6901} kept={'pi>=0.6': 23, 'pi>=0.8': 15}
+[p06] outer done (135s) inner-pick=H85-full inner-mean={'H85-full': 0.6986, 'stab-0.6': 0.651, 'stab-0.8': 0.6793, 'mask-0.6': 0.6253, 'soft-pi': 0.6702} kept={'pi>=0.6': 22, 'pi>=0.8': 15}
+[p07] outer done (158s) inner-pick=H85-full inner-mean={'H85-full': 0.7251, 'stab-0.6': 0.6644, 'stab-0.8': 0.6269, 'mask-0.6': 0.6217, 'soft-pi': 0.6487} kept={'pi>=0.6': 24, 'pi>=0.8': 18}
+[p08] outer done (180s) inner-pick=H85-full inner-mean={'H85-full': 0.6698, 'stab-0.6': 0.6472, 'stab-0.8': 0.6322, 'mask-0.6': 0.6244, 'soft-pi': 0.6336} kept={'pi>=0.6': 24, 'pi>=0.8': 14}
+[p09] outer done (202s) inner-pick=stab-0.8 inner-mean={'H85-full': 0.7003, 'stab-0.6': 0.651, 'stab-0.8': 0.7201, 'mask-0.6': 0.6319, 'soft-pi': 0.6675} kept={'pi>=0.6': 20, 'pi>=0.8': 17}
+
+=== STABILITY TABLE (mean over 9 outer folds, lambda=0.01) ===
+  pf1            pi=1.00 (lam .005=1.00 .02=1.00)
+  log_last1      pi=1.00 (lam .005=1.00 .02=1.00)
+  peak_ratio     pi=1.00 (lam .005=1.00 .02=0.96)
+  hz_s_nz        pi=1.00 (lam .005=1.00 .02=1.00)
+  favshare       pi=1.00 (lam .005=1.00 .02=0.99)
+  fade           pi=1.00 (lam .005=1.00 .02=0.99)
+  proj_g         pi=0.98 (lam .005=0.99 .02=0.92)
+  pfa3           pi=0.98 (lam .005=1.00 .02=0.90)
+  d3             pi=0.98 (lam .005=1.00 .02=0.77)
+  pfa7           pi=0.98 (lam .005=1.00 .02=0.63)
+  last1_prev     pi=0.91 (lam .005=0.97 .02=0.76)
+  pflife         pi=0.89 (lam .005=0.98 .02=0.60)
+  hz_se          pi=0.88 (lam .005=0.98 .02=0.32)
+  hz_s_res       pi=0.88 (lam .005=0.98 .02=0.32)
+  session        pi=0.83 (lam .005=0.91 .02=0.67)
+  lg3            pi=0.75 (lam .005=0.84 .02=0.41)
+  log_m3         pi=0.73 (lam .005=0.96 .02=0.25)
+  log_mean3      pi=0.73 (lam .005=0.96 .02=0.25)
+  cr_g3          pi=0.73 (lam .005=0.85 .02=0.40)
+  cr_max_l3      pi=0.69 (lam .005=0.94 .02=0.47)
+  cr_n           pi=0.66 (lam .005=0.97 .02=0.02)
+  s_x_days       pi=0.62 (lam .005=0.88 .02=0.25)
+  log_days       pi=0.61 (lam .005=0.53 .02=0.55)
+  last1_ratio    pi=0.55 (lam .005=0.78 .02=0.26)
+  m3             pi=0.54 (lam .005=0.85 .02=0.05)
+  peak_pos       pi=0.54 (lam .005=0.54 .02=0.49)
+  peak_age       pi=0.54 (lam .005=0.54 .02=0.49)
+  log_gap        pi=0.51 (lam .005=0.70 .02=0.19)
+  visits_frac    pi=0.49 (lam .005=0.70 .02=0.12)
+  age_vs_nz      pi=0.39 (lam .005=0.44 .02=0.19)
+  young          pi=0.39 (lam .005=0.72 .02=0.09)
+  lg7            pi=0.24 (lam .005=0.48 .02=0.03)
+  pf3            pi=0.23 (lam .005=0.82 .02=0.02)
+  new_track      pi=0.14 (lam .005=0.44 .02=0.01)
+  d2             pi=0.14 (lam .005=0.62 .02=0.01)
+  pf7            pi=0.12 (lam .005=0.51 .02=0.02)
+  accel          pi=0.06 (lam .005=0.38 .02=0.00)
+  s_x_new        pi=0.02 (lam .005=0.21 .02=0.00)
+  hz_s           pi=0.00 (lam .005=0.01 .02=0.00)
+  logslope       pi=0.00 (lam .005=0.00 .02=0.00)
+  first_nz       pi=0.00 (lam .005=0.06 .02=0.00)
+  n_nz           pi=0.00 (lam .005=0.06 .02=0.00)
+  streak         pi=0.00 (lam .005=0.06 .02=0.00)
+=== TOP-3 |w| GATE CHECK (per fold: name, w, pi) ===
+  p01: [('peak_ratio', -1.424, 1.0), ('hz_s_nz', 0.897, 1.0), ('last1_prev', 0.781, 0.96)]  all<0.6? False
+  p02: [('peak_ratio', -1.35, 1.0), ('hz_s_nz', 0.715, 1.0), ('cr_max_l3', 0.665, 0.76)]  all<0.6? False
+  p03: [('peak_ratio', -1.379, 1.0), ('hz_s_nz', 0.708, 1.0), ('m3', -0.699, 0.68)]  all<0.6? False
+  p04: [('peak_ratio', -1.22, 1.0), ('m3', -0.849, 0.74), ('hz_s_nz', 0.74, 1.0)]  all<0.6? False
+  p05: [('peak_ratio', -1.337, 1.0), ('hz_s_nz', 0.834, 1.0), ('last1_prev', 0.7, 0.92)]  all<0.6? False
+  p06: [('peak_ratio', -1.161, 1.0), ('hz_s_nz', 0.748, 1.0), ('cr_max_l3', 0.648, 0.76)]  all<0.6? False
+  p07: [('peak_ratio', -1.251, 1.0), ('proj_g', 0.827, 0.96), ('s_x_new', 0.723, 0.02)]  all<0.6? False
+  p08: [('peak_ratio', -1.355, 1.0), ('m3', -0.732, 0.66), ('hz_s_nz', 0.723, 1.0)]  all<0.6? False
+  p09: [('peak_ratio', -1.277, 1.0), ('hz_s_nz', 0.748, 0.98), ('s_x_new', 0.692, 0.04)]  all<0.6? False
+=== KEPT COUNTS per fold ===
+  {'p01': {'pi>=0.6': 25, 'pi>=0.8': 16}, 'p02': {'pi>=0.6': 25, 'pi>=0.8': 17}, 'p03': {'pi>=0.6': 29, 'pi>=0.8': 17}, 'p04': {'pi>=0.6': 24, 'pi>=0.8': 16}, 'p05': {'pi>=0.6': 23, 'pi>=0.8': 15}, 'p06': {'pi>=0.6': 22, 'pi>=0.8': 15}, 'p07': {'pi>=0.6': 24, 'pi>=0.8': 18}, 'p08': {'pi>=0.6': 24, 'pi>=0.8': 14}, 'p09': {'pi>=0.6': 20, 'pi>=0.8': 17}}
+
+H85-full   STRICT LOSO-9 mean9=0.6482 mean12=0.7362 proxy=88 bars=(9, 8, 6)
+    per-case: {'p01': 0.3869, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.5087, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7421, 'p08': 0.9337, 'p09': 0.6938}
+    regressions vs v23: {}
+stab-0.6   STRICT LOSO-9 mean9=0.6510 mean12=0.7382 proxy=90 bars=(9, 8, 7)
+    per-case: {'p01': 0.3869, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6164, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7479, 'p08': 0.8643, 'p09': 0.6746}
+    regressions vs v23: {}
+stab-0.8   STRICT LOSO-9 mean9=0.6761 mean12=0.7571 proxy=98 bars=(9, 9, 8)
+    per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6164, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7412, 'p08': 0.8669, 'p09': 0.6785}
+    regressions vs v23: {}
+mask-0.6   STRICT LOSO-9 mean9=0.6485 mean12=0.7364 proxy=96 bars=(9, 9, 7)
+    per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6399, 'p05': 0.5531, 'p06': 0.5307, 'p07': 0.6719, 'p08': 0.7968, 'p09': 0.6521}
+    regressions vs v23: {}
+soft-pi    STRICT LOSO-9 mean9=0.6615 mean12=0.7461 proxy=96 bars=(9, 9, 7)
+    per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6164, 'p05': 0.5531, 'p06': 0.5307, 'p07': 0.7453, 'p08': 0.8643, 'p09': 0.6521}
+    regressions vs v23: {}
+NESTED-selected STRICT LOSO-9 mean9=0.6465 mean12=0.7349 proxy=88 bars=(9, 8, 6)
+    per-case: {'p01': 0.3869, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.5087, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7421, 'p08': 0.9337, 'p09': 0.6785}
+    picks: {'p01': 'H85-full', 'p02': 'stab-0.8', 'p03': 'H85-full', 'p04': 'H85-full', 'p05': 'soft-pi', 'p06': 'H85-full', 'p07': 'H85-full', 'p08': 'H85-full', 'p09': 'stab-0.8'}
+    regressions vs v23: {}
+total wall: 202s

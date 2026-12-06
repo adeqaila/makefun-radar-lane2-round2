@@ -1,0 +1,17 @@
+[p01] lam_ML=1.0 kept=16 stab0.8-type2=0.6131 stab-0.8=0.6131 (6s)
+[p02] lam_ML=3.0 kept=17 stab0.8-type2=0.6131 stab-0.8=0.6131 (12s)
+[p03] lam_ML=3.0 kept=17 stab0.8-type2=0.7654 stab-0.8=0.7654 (17s)
+[p04] lam_ML=1.0 kept=16 stab0.8-type2=0.6164 stab-0.8=0.6164 (23s)
+[p05] lam_ML=1.0 kept=15 stab0.8-type2=0.5531 stab-0.8=0.5531 (28s)
+[p06] lam_ML=1.0 kept=15 stab0.8-type2=0.6370 stab-0.8=0.6370 (34s)
+[p07] lam_ML=3.0 kept=18 stab0.8-type2=0.7386 stab-0.8=0.7412 (39s)
+[p08] lam_ML=1.0 kept=14 stab0.8-type2=0.8669 stab-0.8=0.8669 (44s)
+[p09] lam_ML=1.0 kept=17 stab0.8-type2=0.6785 stab-0.8=0.6785 (50s)
+stab0.8-type2    STRICT LOSO-9 mean9=0.6758 mean12=0.7569 proxy=98 bars=(9, 9, 8)
+    per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6164, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7386, 'p08': 0.8669, 'p09': 0.6785}
+    regressions vs v23: {}
+stab-0.8 control STRICT LOSO-9 mean9=0.6761 mean12=0.7571 proxy=98 bars=(9, 9, 8)
+    per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6164, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7412, 'p08': 0.8669, 'p09': 0.6785}
+    regressions vs v23: {}
+lam log: {'p01': {'kept': 16, 'lam_ML': 1.0, 'lam_team_equiv': 1.18, 'logML@1': -440.9, 'logML@ML': -440.9}, 'p02': {'kept': 17, 'lam_ML': 3.0, 'lam_team_equiv': 1.17, 'logML@1': -452.0, 'logML@ML': -451.4}, 'p03': {'kept': 17, 'lam_ML': 3.0, 'lam_team_equiv': 1.17, 'logML@1': -456.0, 'logML@ML': -455.2}, 'p04': {'kept': 16, 'lam_ML': 1.0, 'lam_team_equiv': 1.16, 'logML@1': -417.9, 'logML@ML': -417.9}, 'p05': {'kept': 15, 'lam_ML': 1.0, 'lam_team_equiv': 1.16, 'logML@1': -434.5, 'logML@ML': -434.5}, 'p06': {'kept': 15, 'lam_ML': 1.0, 'lam_team_equiv': 1.16, 'logML@1': -430.0, 'logML@ML': -430.0}, 'p07': {'kept': 18, 'lam_ML': 3.0, 'lam_team_equiv': 1.14, 'logML@1': -393.2, 'logML@ML': -392.8}, 'p08': {'kept': 14, 'lam_ML': 1.0, 'lam_team_equiv': 1.14, 'logML@1': -388.1, 'logML@ML': -388.1}, 'p09': {'kept': 17, 'lam_ML': 1.0, 'lam_team_equiv': 1.14, 'logML@1': -394.0, 'logML@ML': -394.0}}
+total wall: 50s

@@ -1,0 +1,30 @@
+--- Part A seed=20261207 kept(pi>=0.8) per fold: {'p01': 18, 'p02': 17, 'p03': 17, 'p04': 19, 'p05': 17, 'p06': 17, 'p07': 17, 'p08': 15, 'p09': 16} (47s) ---
+stab-0.8 seed=20261207 STRICT LOSO-9 mean9=0.6761 mean12=0.7571 proxy=98 bars=(9, 9, 8)
+    per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6164, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7479, 'p08': 0.8669, 'p09': 0.6718}
+    regressions vs v23: {}
+H85-full seed=20261207 STRICT LOSO-9 mean9=0.6482 mean12=0.7362 proxy=88 bars=(9, 8, 6)
+    per-case: {'p01': 0.3869, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.5087, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7421, 'p08': 0.9337, 'p09': 0.6938}
+    regressions vs v23: {}
+--- Part A seed=20261208 kept(pi>=0.8) per fold: {'p01': 17, 'p02': 18, 'p03': 18, 'p04': 16, 'p05': 17, 'p06': 17, 'p07': 19, 'p08': 14, 'p09': 16} (94s) ---
+stab-0.8 seed=20261208 STRICT LOSO-9 mean9=0.6585 mean12=0.7438 proxy=96 bars=(9, 9, 7)
+    per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6399, 'p05': 0.5531, 'p06': 0.5307, 'p07': 0.6817, 'p08': 0.8669, 'p09': 0.6621}
+    regressions vs v23: {}
+H85-full seed=20261208 STRICT LOSO-9 mean9=0.6482 mean12=0.7362 proxy=88 bars=(9, 8, 6)
+    per-case: {'p01': 0.3869, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.5087, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7421, 'p08': 0.9337, 'p09': 0.6938}
+    regressions vs v23: {}
+[B p01] inner-pick=H85-full inner-mean={'H85-full': 0.7288, 'stab-0.6': 0.6821, 'stab-0.8': 0.6762, 'mask-0.6': 0.6517, 'soft-pi': 0.6756} (120s)
+[B p02] inner-pick=stab-0.6 inner-mean={'H85-full': 0.6509, 'stab-0.6': 0.6843, 'stab-0.8': 0.6828, 'mask-0.6': 0.6505, 'soft-pi': 0.6744} (147s)
+[B p03] inner-pick=H85-full inner-mean={'H85-full': 0.6991, 'stab-0.6': 0.637, 'stab-0.8': 0.6666, 'mask-0.6': 0.6416, 'soft-pi': 0.6526} (174s)
+[B p04] inner-pick=H85-full inner-mean={'H85-full': 0.7065, 'stab-0.6': 0.6532, 'stab-0.8': 0.6643, 'mask-0.6': 0.6576, 'soft-pi': 0.6631} (201s)
+[B p05] inner-pick=H85-full inner-mean={'H85-full': 0.6858, 'stab-0.6': 0.6635, 'stab-0.8': 0.6823, 'mask-0.6': 0.6819, 'soft-pi': 0.6797} (227s)
+[B p06] inner-pick=H85-full inner-mean={'H85-full': 0.6986, 'stab-0.6': 0.6507, 'stab-0.8': 0.6789, 'mask-0.6': 0.624, 'soft-pi': 0.6696} (254s)
+[B p07] inner-pick=H85-full inner-mean={'H85-full': 0.7251, 'stab-0.6': 0.6253, 'stab-0.8': 0.6266, 'mask-0.6': 0.5966, 'soft-pi': 0.6487} (281s)
+[B p08] inner-pick=H85-full inner-mean={'H85-full': 0.6698, 'stab-0.6': 0.6337, 'stab-0.8': 0.6355, 'mask-0.6': 0.6238, 'soft-pi': 0.6441} (307s)
+[B p09] inner-pick=stab-0.8 inner-mean={'H85-full': 0.7003, 'stab-0.6': 0.6523, 'stab-0.8': 0.7201, 'mask-0.6': 0.6323, 'soft-pi': 0.6586} (333s)
+
+--- Part B: matched-inner (B=50/iters=300) nested ---
+NESTED-matched         STRICT LOSO-9 mean9=0.6465 mean12=0.7349 proxy=88 bars=(9, 8, 6)
+    per-case: {'p01': 0.3869, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.5087, 'p05': 0.5531, 'p06': 0.637, 'p07': 0.7421, 'p08': 0.9337, 'p09': 0.6785}
+    regressions vs v23: {}
+    picks: {'p01': 'H85-full', 'p02': 'stab-0.6', 'p03': 'H85-full', 'p04': 'H85-full', 'p05': 'H85-full', 'p06': 'H85-full', 'p07': 'H85-full', 'p08': 'H85-full', 'p09': 'stab-0.8'}
+total wall: 333s

@@ -1,0 +1,13 @@
+stab-0.8 iters=400 STRICT LOSO-9 mean9=0.6627 mean12=0.7470 proxy=96 bars=(9, 9, 7)
+  per-case: {'p01': 0.6131, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.6164, 'p05': 0.5531, 'p06': 0.5307, 'p07': 0.7472, 'p08': 0.8669, 'p09': 0.6582}
+  kept pi>=0.8 per fold: {'p01': 16, 'p02': 17, 'p03': 16, 'p04': 17, 'p05': 15, 'p06': 14, 'p07': 15, 'p08': 14, 'p09': 14}
+  regressions vs v23: {}
+
+=== p01 CORRECTED error analysis (g45301 BO vs g60941 full-#1) ===
+  full-43 z: g45301=-0.275 g60941=2.216 (diff -2.491)
+  stab-0.8 z: g45301=0.793 g60941=1.958 (diff -1.165)
+  full-model z-diff contributions (g45301-g60941) top8: [('hz_s_nz', -2.06), ('s_x_new', -1.91), ('peak_ratio', -1.33), ('hz_s_res', 1.14), ('hz_se', 1.14), ('new_track', -1.09), ('s_x_days', 1.0), ('last1_ratio', -0.97)]
+    pi of those: {'hz_s_nz': 1.0, 's_x_new': 0.0, 'peak_ratio': 1.0, 'hz_s_res': 0.94, 'hz_se': 0.94, 'new_track': 0.08, 's_x_days': 0.72, 'last1_ratio': 0.48}
+  stable-model z-diff contributions top8: [('hz_s_nz', -3.02), ('peak_ratio', -1.4), ('proj_g', 0.83), ('hz_s_res', 0.74), ('hz_se', 0.74), ('d3', 0.61), ('favshare', -0.31), ('fade', 0.21)]
+  kept08 (16): ['pf1', 'pfa3', 'pfa7', 'pflife', 'proj_g', 'log_last1', 'favshare', 'session', 'fade', 'peak_ratio', 'hz_s_res', 'hz_se', 'hz_s_nz', 'd3', 'last1_prev', 'cr_n']
+total wall: 60s
