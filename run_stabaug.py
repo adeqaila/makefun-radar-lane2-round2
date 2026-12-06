@@ -36,7 +36,8 @@ H85 = {'p01': 0.3869, 'p02': 0.6131, 'p03': 0.7654, 'p04': 0.5087,
        'p09': 0.6938}
 
 def load_exc():
-    src = open('/home/hatch/workspace/makefun/radar-work/lab-lane4/ref6/ref6.py').read()
+    here = os.path.dirname(os.path.abspath(__file__))
+    src = open(os.path.join(here, 'lab', 'ref6.py')).read()
     cut = src.index('# ================================================================ RUN')
     g = {'__name__': 'aug_defs'}
     exec(compile(src[:cut], 'ref6_defs', 'exec'), g)
